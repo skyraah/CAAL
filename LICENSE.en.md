@@ -1,165 +1,146 @@
 # Community Art Asset License (CAAL)
 
-Version 1.0 (consolidated draft)
+Version 1.0
 
 Copyright © [Year] [Rights Holder]
-Publication date: [Date]
-Licensing contact: [Contact details or licensing page]
+Publication Date: [Date]
+Licensing Contact: [Contact Information or Licensing Page]
 
-## 1. Scope and definitions
+## 1. Scope and Definitions
 
-1.1 This license applies to textures, illustrations, icons, interface artwork, models, and other artistic works (the “Assets”) expressly designated by the Rights Holder as being released under this license, through a file notice, an asset manifest, metadata, or another clear indication.
+1.1 This License applies to textures, illustrations, icons, user-interface artwork, models, and other artistic works (collectively, the “Assets”, and each an “Asset”) that a Rights Holder expressly designates for release under this License by means of a file notice, asset manifest, metadata, or other clear indication.
 
-1.2 “Rights Holder” means a natural person, legal person, or other entity that lawfully holds the relevant copyright or has authority to grant the permissions in this license. The Rights Holder grants permissions only to the extent of the rights it lawfully holds or has authority to grant.
+1.2 “Rights Holder” means any natural person, legal entity, or unincorporated organization that lawfully holds copyright in an Asset or is authorized to grant the permissions set forth in this License.
 
-1.3 “Derivative Work” means a work that has been modified, adapted, or otherwise creatively processed and which retains expression in an original Asset protected under copyright law.
+1.3 “Derivative Work” means any work created by modifying, adapting, or otherwise creatively transforming an Asset that retains copyrightable expression from that Asset. Merely integrating or packaging an Asset alongside independent code or other materials within the same project does not render that project as a whole a Derivative Work.
 
-1.4 This license does not apply to separately licensed source code, third-party assets, or other material expressly licensed under different terms.
+1.4 This License does not apply to program source code, third-party materials, or other content distributed alongside an Asset that is expressly governed by separate licensing terms.
 
-## 2. Grant and acceptance
+## 2. License Grant and Acceptance
 
-2.1 Subject to compliance with the licensing conditions in Sections 3, 4, and 5, the Rights Holder grants the user a worldwide, royalty-free, nonexclusive license for noncommercial use, effective for the duration of the relevant copyright protection, to:
+2.1 Subject to and conditioned upon compliance with Sections 3 through 5, the Rights Holder grants the user, within the scope of rights held or licensable by the Rights Holder, a worldwide, royalty-free, non-exclusive, non-commercial license for the duration of applicable copyright protection to:
 
-(a) reproduce, display, communicate, and distribute the Assets;
+(a) reproduce, display, and communicate or transmit the Assets;
 (b) modify the Assets and create Derivative Works;
-(c) incorporate the Assets and Derivative Works into games, software, visual works, and other noncommercial projects;
-(d) distribute the Assets, Derivative Works, and projects incorporating them in accordance with this license.
+(c) integrate the Assets or Derivative Works into games, software, audiovisual works, and other non-commercial projects; and
+(d) distribute the Assets, Derivative Works, or projects incorporating any of the foregoing in accordance with this License.
 
-2.2 Where the terms have been reasonably brought to the user's attention, the user accepts this license by expressly agreeing to it or by conduct sufficient under applicable law to establish acceptance. The user may decline this license but may not then claim the permissions it grants.
+2.2 By expressly assenting to this License, or by performing any act that requires permission under this License, the user accepts and agrees to be bound by its terms. A user who does not accept this License has no permission to exercise any rights granted hereunder.
 
-2.3 The fact that an Asset is freely obtainable, publicly accessible, or downloadable does not itself authorize uses outside this license. This does not affect rights conferred by law or other valid licenses.
+2.3 The fact that an Asset is available free of charge, publicly accessible, or downloadable does not give rise to any implied license beyond the express scope of this License.
 
-## 3. Attribution and redistribution conditions
+## 3. Attribution and Redistribution Conditions
 
-3.1 When publicly distributing Assets, Derivative Works, or projects incorporating them, the distributor must:
+3.1 Any distributor who publicly distributes an Asset, a Derivative Work, or a project incorporating either must comply with all of the following conditions:
 
-(a) clearly identify the original author, Rights Holder, source, and applicable license on the project's release page, if one exists, and in a copyright notice accompanying the distribution. If the project's source code is publicly available, retain the information in the repository's documentation, copyright notices, or asset manifest. This provision does not require release of otherwise closed-source project code;
+(a) clearly identify the original author, the Rights Holder, the source of the Asset, and the applicability of this License both on the project's release page (if any) and in a copyright notice file accompanying the distribution; and, if the project's source code is publicly available, retain the same information in the source repository's documentation, copyright notices, or asset manifest;
 
-(b) clearly disclose whether the Assets have been modified, retain existing copyright notices, and refrain from misrepresenting provenance, misattributing authorship, or claiming an original Asset or another person's retained creative expression as their own independently created work;
+(b) indicate if an Asset has been modified, and not conceal creative provenance, misattribute authorship, or represent an original Asset—or another person's original expression retained therein—as the distributor's own independent creation;
 
-(c) include the complete text of this license with the distributed Assets or project;
+(c) include the complete text of this License with the distributed Asset, Derivative Work, or project;
 
-(d) continue to license each redistributed original or derivative art asset, taken as an individual art asset, under this license, and refrain from granting rights to it that conflict with this license. This condition does not extend to independent code, artwork, or other content, and does not transfer copyright in the derivative author's own original contributions;
+(d) continue to license each redistributed Asset and Derivative Work, on a per-asset basis, under this License, without imposing or purporting to grant terms that conflict with this License; provided that this requirement does not extend to program code or other materials in a project that are independent of the Asset, does not require disclosure of project source code, and does not alter ownership of copyright in a derivative author's own original contributions; and
 
-(e) refrain from unauthorized deletion, alteration, concealment, or falsification of copyright notices, attribution, watermarks, sources, license terms, and other rights management information, or from continuing to distribute relevant Assets while knowing or having reason to know that such information was removed or altered without permission, except as otherwise provided by applicable law. Where unavoidable technical reasons prevent retention of the original information, preserve it by a reasonably equivalent and accessible means.
+(e) preserve all existing rights management information associated with the Asset—including copyright notices, attribution, watermarks, source identifiers, and license terms—and neither remove, alter, conceal, or falsify such information without authorization, nor distribute an Asset knowing or having reasonable grounds to know that such information has been removed or altered without authorization; where objective technical constraints prevent retaining such information in its original medium, it must be provided through an accompanying file or other reasonably equivalent means.
 
-3.2 Merely using a project, playing a game, recording or livestreaming gameplay, sharing screenshots, or ordinarily demonstrating the operation of a project does not create additional attribution or license-inclusion obligations under this license solely because an Asset appears in that activity.
+3.2 Merely using a project in the ordinary course, playing a game, recording or livestreaming gameplay, sharing gameplay screenshots, or demonstrating a project in operation does not trigger the attribution or license-delivery obligations of Section 3.1 solely because an Asset appears on screen; however, this exemption does not apply to extracting and redistributing an Asset as a standalone resource, or furnishing reusable Assets under the guise of display or demonstration.
 
-This exemption does not apply to extracting and redistributing Assets as independent resources, or offering reusable Assets under the guise of displaying them.
+3.3 Each downstream recipient who obtains an Asset or Derivative Work through a compliant distribution automatically receives a direct license from the respective Rights Holders under the terms of this License.
 
-3.3 A downstream recipient who obtains Assets in accordance with this Section may obtain a license directly under these terms, to the extent the relevant Rights Holder has authority to grant it.
+## 4. Commercial Use Restrictions
 
-## 4. Commercial use restrictions
+4.1 This License grants no right to make commercial use of any Asset or Derivative Work. Absent prior written authorization from each relevant Rights Holder, no Asset or Derivative Work may be used for any commercial purpose.
 
-4.1 This license does not grant commercial-use rights. The Assets, Derivative Works, and content subject to this license may not be used for commercial purposes without the relevant Rights Holder's express prior written authorization.
+4.2 A “commercial purpose” means any use primarily intended for or directed toward commercial advantage, monetary compensation, or other economic benefit in connection with an Asset (which, throughout this Section 4, includes any Derivative Work), including without limitation:
 
-4.2 A commercial purpose is use primarily intended to obtain commercial advantage, monetary compensation, or other economic benefit, including but not limited to:
+(a) selling, leasing, or accepting paid commissions involving an Asset, or otherwise furnishing an Asset for consideration;
+(b) incorporating an Asset into a paid product, paid service, or paywalled content; or
+(c) using an Asset in commercial advertising, commercial promotion, or other for-profit activities directly linked to the use of the Asset.
 
-(a) selling, renting, or otherwise providing the Assets for payment;
-(b) incorporating the Assets into paid products, paid services, or content accessible only upon payment;
-(c) using the Assets in commercial advertisements, commercial promotions, or revenue-generating activities attributable to their use.
+Whether a use serves a commercial purpose is determined by the nature and objective intent of the use, regardless of whether actual profit is realized. Making a project available for free download does not by itself establish that its use is non-commercial.
 
-A commercial purpose does not depend on whether the activity ultimately makes a profit. The availability of a project as a free download is not, on its own, sufficient to establish noncommercial use.
+4.3 The fact that an Asset is adapted for or runs within paid third-party software or products, or appears alongside advertisements placed independently by a third-party platform without revenue sharing with the user, does not constitute commercial use by that user.
 
-4.3 The mere use of an Asset with an otherwise paid third-party product or software, or its appearance in a third-party advertising environment from which the user obtains no benefit, does not by itself constitute commercial use of the Asset by that user.
+### 4.4 Community Creator Revenue Exceptions
 
-### 4.4 Community creation revenue exception
+Subject to compliance with all other terms of this License, the following activities do not constitute prohibited commercial use under this Section:
 
-Subject to the other terms of this license, the following activities are not treated as restricted commercial use under this license and do not require separate commercial authorization:
+(a) distributing a project free of charge on a public distribution platform and receiving creator rewards, ad-revenue shares, or similar standard platform incentives through that platform's ordinary mechanisms;
 
-(a) obtaining ordinary creator rewards, advertising revenue shares, or comparable incentives through an open distribution platform's usual mechanisms for distributing a project free of charge;
+(b) receiving voluntary donations, sponsorships, or grants to support a creator or the development and maintenance of a project—including offering acknowledgments, community roles, or similar perks that confer no differential access to content—provided that payment is not made a condition for obtaining an Asset or project-exclusive content, custom deliverables, early access, or feature unlocks;
 
-(b) receiving voluntary donations, sponsorships, or funding in support of creators and their creative, development, or maintenance activities. Acknowledgments, community status, and other benefits that do not affect access to project content or functionality may be provided, but payment must not be a condition for obtaining the Assets, Derivative Works, exclusive project content, commissioned delivery, early access, or feature unlocks;
+(c) setting voluntary donation milestones unattached to bespoke or commissioned requests, and releasing the resulting work to all users free of charge and on equal terms once a milestone is met; and
 
-(c) establishing voluntary donation goals and making the resulting creative work freely available to everyone when those goals are reached;
+(d) receiving standard platform ad-revenue shares or gratuitous audience support in the course of ordinary gameplay, livestreaming, video recording, screenshotting, or demonstrating a project in operation, provided that the Asset itself is neither sold as merchandise nor used as the primary subject of commercial promotion.
 
-(d) receiving ordinary advertising revenue or voluntary, nonreciprocal audience support in the course of ordinary gameplay, livestreams, recordings, screenshots, or demonstrations of a project's operation, provided that the Assets themselves are not sold as goods or used as the primary object of commercial promotion.
+The exceptions in this Section 4.4 apply solely to projects embodying substantial independent creative contributions. They do not apply where a person merely reposts, repackages, converts formats, or makes minor color adjustments or other insubstantial modifications to Assets and relies primarily on the Assets themselves to attract an audience for platform incentives or donations.
 
-These exceptions do not apply to activities in which copying, repackaging, or minimally modifying Assets covered by this license is the principal means of earning revenue. In assessing this, consider the project's substantial independent creative contributions, whether the Assets are its principal attraction, and whether modifications substantially exceed such processing as repackaging, format conversion, or minor recoloring.
+## 5. Artificial Intelligence Use Restrictions
 
-These exceptions also do not authorize selling Assets, paid access, accepting paid commissions to create covered Assets, or other commercial exploitation.
+For purposes of this Section 5, “AI System” includes discriminative, generative, and other machine-learning models, as well as any tool or system driven or partly controlled by such models. All restrictions on Assets in this Section apply equally to Derivative Works. Whether for commercial or non-commercial purposes, this License grants no permission for any of the artificial-intelligence activities set forth below; without prior written authorization from each relevant Rights Holder, no user may perform, engage another to perform, or knowingly assist another in performing any of the following acts:
 
-## 5. Artificial intelligence use restrictions
+### 5.1 Training and Data Mining
 
-For purposes of this license, an artificial intelligence (AI) system includes discriminative, generative, and other machine-learning models, and systems controlled in part by such models. References to Assets in this Section include Derivative Works subject to this license. The uses below fall outside the permissions granted under this license. Unless provided otherwise by law or expressly authorized in writing in advance by the relevant Rights Holder, the user must not carry out these activities directly, commission others to do so, or knowingly assist others in doing so.
+No Asset may be scraped, collected, reproduced, extracted, converted, stored, supplied, or otherwise used to build datasets or to train, fine-tune (including via LoRA or other model-adaptation techniques), or otherwise develop or optimize any AI or machine-learning model.
 
-### 5.1 Training and data mining
+Each Rights Holder expressly reserves all rights relating to text and data mining (TDM) under applicable law and grants no such permission under this License.
 
-The Assets and protected Derivative Works must not be collected, copied, extracted, organized, transformed, stored, supplied, or used for the purpose of training, pretraining, retraining, fine-tuning, LoRA training, model adaptation, or otherwise improving AI or machine-learning models.
+### 5.2 Direct Modification
 
-The Rights Holder expressly reserves, to the extent permitted by applicable law, the rights implicated by text and data mining (TDM) for those purposes and expressly declines to grant the relevant permissions under this license.
+No AI System may be used to modify, repaint, transform, complete, or otherwise adapt the visual content of an Asset, including without limitation through image-to-image generation, inpainting, generative fill, color adjustment, or structural reconstruction.
 
-### 5.2 Direct modification
+### 5.3 Indirect Modification
 
-AI systems must not be used to modify, repaint, adjust, transform, complete, or otherwise adapt the visual content of the Assets, including but not limited to image-to-image generation, inpainting, generative filling, color adjustment, and structural reconstruction.
+No AI System may be used to generate, design, or configure any program, algorithm, script, shader, parameter set, batch pipeline, or specific drawing instructions targeted at a particular Asset, set of Assets, or actual visual modification task in order to modify an Asset thereby.
 
-### 5.3 Indirect modification
+Any modification in which an AI System actually participates in determining the concrete visual modification scheme for an Asset constitutes prohibited indirect modification—regardless of whether the AI System directly reads the original Asset, references its original filename, or directly outputs an image, and regardless of whether that scheme is ultimately executed by a computer program or carried out manually by a human. Sections 5.2 and 5.3 apply irrespective of the degree of visual similarity between the modified output and the original Asset.
 
-AI systems must not be used to generate, write, design, direct, or control programs, algorithms, scripts, shaders, parameter configurations, batch processes, or other tools for an Asset, collection of Assets, or actual visual modification task, and then implement a modification by those means.
+### 5.4 Imitation and Recreation
 
-This provision turns on whether AI actually participates in determining the visual modification of an Asset. It does not depend on whether AI directly reads the Asset, identifies the original filename, outputs an image, or whether an intermediate program or instruction is ultimately executed by a person or an ordinary computer program.
+No AI System may be used—taking an Asset's image, extracted visual features, or a detailed description derived from an Asset as an input, reference, benchmark, or control condition—to regenerate content that is substantially similar to the original Asset's protected visual expression, whether via image generation, procedural rendering, code generation, or otherwise.
 
-Using specific visual modification plans, drawing instructions, parameters, or other creative decisions produced by AI to implement a modification of an Asset's visual content constitutes indirect AI modification even if a person ultimately executes the modification manually.
+Substantial similarity is assessed by comparing the original selection and arrangement of protected expression—such as composition, silhouette, texture, pattern, and color arrangement—without requiring pixel-for-pixel identity or a fixed numerical similarity threshold. Sharing only underlying creative ideas, general artistic style, public-domain elements, or conventional visual elements does not establish substantial similarity.
 
-Sections 5.2 and 5.3 do not require that the modification result meet any particular threshold of similarity to the original Asset.
+### 5.5 Provision to Third Parties and Anti-Circumvention
 
-### 5.4 Imitation and recreation
-
-AI systems must not be used, directly or indirectly, with an Asset's image, visual content, extracted visual features, or specific descriptions derived from an Asset as input, reference, comparison, or control conditions, to recreate content whose visual expression is substantially similar to the original Asset's protected original expression, whether through image generation, programmatic drawing, code generation, or any other means.
-
-Substantial similarity is assessed in relation to specific expression protected under applicable law, taking into account composition, contours, texture, patterns, color arrangement, and the original selection and combination of visual elements. It does not require identical pixels, direct copying of the original file, or any fixed numerical similarity percentage.
-
-Shared creative ideas, general artistic style, public-domain elements, or common visual elements alone are insufficient to establish substantial similarity.
-
-### 5.5 Third-party provision and circumvention
-
-The user must not provide an Asset to a service and authorize or facilitate its processing while knowing or having reason to know that the service will process it for a purpose prohibited by this Section.
-
-The user must not intentionally circumvent this Section by cropping, resizing, transcoding, recoloring, preliminary modifications, intermediate outputs, staged generation, third-party tools, or manual intermediation.
-
-These restrictions apply to both commercial and noncommercial uses.
+No user may supply an Asset to a third-party service and authorize or facilitate its processing while knowing or having reasonable grounds to know that the service will subject the Asset to an act prohibited by this Section 5; nor may any user circumvent the restrictions of this Section 5 through cropping, scaling, transcoding, preliminary edits, multi-stage generation, intermediate artifacts, or human relay.
 
 ### 5.6 Exclusions
 
-This Section does not prohibit independent human creation, ordinary non-AI image processing controlled by a person, or routine file management, lossless format conversion, entry of copyright metadata, image recognition, and software development that do not involve a prohibited use under this Section.
+The restrictions in this Section 5 do not apply to:
 
-Using AI solely to provide aesthetic evaluation, review, identify issues, identify compliance with existing quality standards, or suggest general creative goals does not constitute indirect modification if a person independently determines and implements the specific visual modification plan. Quality checks may report exact problem locations, measurements, or objective standards; this does not permit implementation of a specific visual modification plan determined by AI.
+(a) independent creation that makes no use of an Asset; conventional non-AI image processing and format conversion not involving indirect modification under Section 5.3; or file management, copyright metadata embedding, pure image recognition, and general software development that do not involve any act prohibited by this Section 5;
 
-General-purpose image-processing tools selected and controlled by a person and not generated, designed, modified, or directed by AI for the Asset or actual modification task are not deemed indirect modification tools solely because AI assistance was used in their development.
+(b) using an AI System solely for aesthetic critique, quality review, or specification checking (including reporting defect locations, diagnostic metrics, or compliance with objective criteria) or for suggesting general creative goals, where a human independently devises and executes the concrete visual modification scheme; or
 
-Works created independently without using the Assets are not governed by this Section.
+(c) human selection and operation of a general-purpose image-processing tool to process an Asset, where that tool was not generated, designed, or tailored by an AI System for the Asset or actual modification task, merely because AI assistance was used during the tool's own software development.
 
-## 6. Reservation of rights and additional authorization
+## 6. Reservation of Rights and Additional Permissions
 
-6.1 Copyright and other intellectual property rights in the Assets belong to their respective rights holders. This license grants only the nonexclusive permissions expressly identified and does not transfer copyright or other intellectual property rights.
+6.1 Copyright and all other intellectual property rights in the Assets remain with their respective rightsholders. This License grants only the non-exclusive permissions expressly set forth herein; it does not assign or transfer any copyright or other intellectual property right, nor does it grant any trademark, patent, or other rights. Each Rights Holder reserves all rights not expressly granted, including the right to exercise its rights directly and to grant separate licenses to third parties.
 
-6.2 The Rights Holder reserves all rights it lawfully enjoys, including the rights to exercise them itself and grant other licenses to third parties. Granting a permission does not itself change ownership of the copyright in the Assets.
+6.2 Any additional license separately granted by a Rights Holder for a specific party, specific Asset, or specific use is effective solely within the scope of that grantor's own rights and the express terms of that separate grant; it neither confers general authorization on other users nor affects the remaining terms of this License.
 
-6.3 Additional permissions granted to particular parties, for particular Assets, or for particular purposes are effective only within their expressly specified scope. They do not create general authorization for other users or otherwise change the terms of this license.
+6.3 The publication of any subsequent version of this License does not affect permissions already validly obtained by users under an existing version.
 
-6.4 New versions of this license do not automatically modify or revoke permissions previously validly granted by the Rights Holder.
+## 7. Termination, Cure, and Legal Remedies
 
-## 7. Termination, cure, and legal remedies
+7.1 If a user breaches any licensing condition set forth in Section 3, Section 4, or Section 5, that user's license under this License with respect to the affected Assets terminates automatically.
 
-7.1 If the user violates the licensing conditions in Sections 3, 4, or 5, their license to the affected Assets under this license terminates automatically to the extent permitted by applicable law.
+7.2 Where a breach consists solely of an inadvertent omission of attribution, source identification, modification notice, or the text of this License—and involves no tampering with rights management information, false claim of original authorship, unauthorized commercial use, or violation of Section 5—the user's license is automatically reinstated as of the date of full cure, provided the user completes full cure within 30 days after the earlier of becoming aware of the breach or receiving notice thereof.
 
-7.2 If the violation consists only of an unintentional omission of attribution, source, or license text and does not involve another prohibited use, and the user fully corrects it within 30 days of first becoming aware of the violation or receiving notice of it, whichever is earlier, their license is automatically reinstated as of the date of complete correction.
+7.3 Following termination, unless the license is reinstated under Section 7.2 or restored in writing by each relevant Rights Holder, the user must immediately cease all acts requiring authorization from the Rights Holder.
 
-Intentional removal, alteration, or falsification of rights management information, false claims of original authorship, unauthorized commercial use, and violations of the AI-use restrictions are not eligible for this automatic reinstatement mechanism.
+7.4 Each Rights Holder may pursue all remedies available under applicable law for copyright infringement or breach of contract, including injunctive relief, elimination of adverse effects, apology, and damages.
 
-7.3 Upon termination, the user must cease further activities requiring authorization from the Rights Holder unless the license has been reinstated under Section 7.2, another independent lawful basis applies, or the relevant Rights Holder has restored authorization in writing.
+7.5 Termination of a breaching user's license does not affect valid licenses already lawfully obtained by other compliant recipients. Reinstatement under Section 7.2 does not absolve the user of legal liability incurred for conduct prior to full cure.
 
-7.4 The Rights Holder may seek remedies available under applicable law for breach of contract, copyright infringement, or other legal grounds, including cessation of infringement, correction of harm, compensation for losses, and other necessary measures permitted by law.
+## 8. Statutory Rights, Disclaimer, and Severability
 
-7.5 Termination does not affect valid licenses lawfully obtained by other compliant recipients. Reinstatement does not itself relieve the user of liability under applicable law for prior conduct.
+8.1 Nothing in this License restricts or excludes fair use, fair dealing, statutory licenses, or other copyright limitations and exceptions, nor any other statutory rights or defenses that cannot be excluded by agreement under applicable law.
 
-## 8. Statutory rights, disclaimer, and severability
+8.2 The Assets are provided “AS IS”. Unless otherwise expressly undertaken in writing by a Rights Holder, the Rights Holder makes no express or implied warranties of any kind, including without limitation warranties of title, non-infringement, or fitness for a particular purpose. To the maximum extent permitted by applicable law, no Rights Holder shall be liable for any direct, indirect, or incidental damages arising out of the use of or inability to use the Assets.
 
-8.1 This license does not limit or exclude non-waivable rights, copyright exceptions, or other statutory defenses available to users under applicable law.
+8.3 If any provision of this License is held invalid or unenforceable, it shall be reformed to the minimum extent necessary to comply with applicable law—or, if reformation is not possible, severed—without affecting the validity or enforceability of the remaining provisions.
 
-8.2 The Assets are provided as is. Except as otherwise mandatorily provided by applicable law or expressly promised by the Rights Holder, the Rights Holder makes no express or implied warranties and disclaims liability arising from use of the Assets only to the extent permitted by law. Liability that may not lawfully be waived or limited is not affected.
-
-8.3 If any provision of this license is invalid or unenforceable under applicable law, the remaining provisions remain effective to the extent permitted by that law.
-
-8.4 When this license is published in multiple languages, the Chinese text prevails in the event of a difference in interpretation between the Chinese and English texts, except as otherwise provided by applicable law.
-
+8.4 If this License is published in multiple languages and any discrepancy in interpretation arises among language versions, the Chinese text governs.
