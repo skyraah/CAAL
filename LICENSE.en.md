@@ -35,9 +35,9 @@ Licensing Contact: [Contact Information or Licensing Page]
 
 (a) clearly identify the original author, the Rights Holder, the source of the Asset, and the applicability of this License both on the project's release page (if any) and in a copyright notice file accompanying the distribution; and, if the project's source code is publicly available, retain the same information in the source repository's documentation, copyright notices, or asset manifest;
 
-(b) indicate if an Asset has been modified, and not conceal creative provenance, misattribute authorship, or represent an original Asset—or another person's original expression retained therein—as the distributor's own independent creation;
+(b) where an Asset has been modified, indicate the modification, and not conceal creative provenance, misattribute authorship, or represent an original Asset—or another person's original expression retained therein—as the distributor's own independent creation;
 
-(c) include the complete text of this License with the distributed Asset, Derivative Work, or project;
+(c) provide the complete text of this License with the distributed Asset, Derivative Work, or project;
 
 (d) continue to license each redistributed Asset and Derivative Work, on a per-asset basis, under this License, without imposing or purporting to grant terms that conflict with this License; provided that this requirement does not extend to program code or other materials in a project that are independent of the Asset, does not require disclosure of project source code, and does not alter ownership of copyright in a derivative author's own original contributions; and
 
@@ -67,13 +67,13 @@ Subject to compliance with all other terms of this License, the following activi
 
 (a) distributing a project free of charge on a public distribution platform and receiving creator rewards, ad-revenue shares, or similar standard platform incentives through that platform's ordinary mechanisms;
 
-(b) receiving voluntary donations, sponsorships, or grants to support a creator or the development and maintenance of a project—including offering acknowledgments, community roles, or similar perks that confer no differential access to content—provided that payment is not made a condition for obtaining an Asset or project-exclusive content, custom deliverables, early access, or feature unlocks;
+(b) receiving voluntary donations, sponsorships, or grants to support a creator or the development and maintenance of a project—including offering acknowledgments, community status identifiers, or similar recognition conferring no differential access to content—provided that payment is not made a condition for obtaining an Asset or project-exclusive content, custom deliverables, early access, or feature unlocks;
 
 (c) setting voluntary donation milestones unattached to bespoke or commissioned requests, and releasing the resulting work to all users free of charge and on equal terms once a milestone is met; and
 
-(d) receiving standard platform ad-revenue shares or gratuitous audience support in the course of ordinary gameplay, livestreaming, video recording, screenshotting, or demonstrating a project in operation, provided that the Asset itself is neither sold as merchandise nor used as the primary subject of commercial promotion.
+(d) receiving standard platform ad-revenue shares or gratuitous audience support in the course of ordinary gameplay, livestreaming, video recording, capturing screenshots, or demonstrating a project in operation, provided that the Asset itself is neither offered as an object of sale nor used as the primary subject of commercial promotion.
 
-The exceptions in this Section 4.4 apply solely to projects embodying substantial independent creative contributions. They do not apply where a person merely reposts, repackages, converts formats, or makes minor color adjustments or other insubstantial modifications to Assets and relies primarily on the Assets themselves to attract an audience for platform incentives or donations.
+The exceptions in this Section 4.4 apply solely to projects embodying substantial independent creative contributions. They do not apply where a person merely copies verbatim, repackages, converts formats, or makes minor color adjustments or other insubstantial modifications to Assets, relying primarily on the Assets themselves as the principal attraction to obtain platform incentives or donations.
 
 ## 5. Artificial Intelligence Use Restrictions
 
@@ -93,11 +93,11 @@ No AI System may be used to modify, repaint, transform, complete, or otherwise a
 
 No AI System may be used to generate, design, or configure any program, algorithm, script, shader, parameter set, batch pipeline, or specific drawing instructions targeted at a particular Asset, set of Assets, or actual visual modification task in order to modify an Asset thereby.
 
-Any modification in which an AI System actually participates in determining the concrete visual modification scheme for an Asset constitutes prohibited indirect modification—regardless of whether the AI System directly reads the original Asset, references its original filename, or directly outputs an image, and regardless of whether that scheme is ultimately executed by a computer program or carried out manually by a human. Sections 5.2 and 5.3 apply irrespective of the degree of visual similarity between the modified output and the original Asset.
+Any modification in which an AI System actually participates in determining the concrete visual modification scheme for an Asset constitutes prohibited indirect modification—regardless of whether the AI System directly reads the original Asset, references its original filename, or directly outputs an image, and regardless of whether that scheme is ultimately executed by a computer program or by a human. Sections 5.2 and 5.3 apply irrespective of the degree of visual similarity between the modified output and the original Asset.
 
 ### 5.4 Imitation and Recreation
 
-No AI System may be used—taking an Asset's image, extracted visual features, or a detailed description derived from an Asset as an input, reference, benchmark, or control condition—to regenerate content that is substantially similar to the original Asset's protected visual expression, whether via image generation, procedural rendering, code generation, or otherwise.
+No AI System may be used—taking an Asset's image, extracted visual features, or a detailed description derived from an Asset as an input, reference, benchmark, or control condition—to generate content that is substantially similar to the original Asset's protected visual expression, whether via image generation, procedural rendering, code generation, or otherwise.
 
 Substantial similarity is assessed by comparing the original selection and arrangement of protected expression—such as composition, silhouette, texture, pattern, and color arrangement—without requiring pixel-for-pixel identity or a fixed numerical similarity threshold. Sharing only underlying creative ideas, general artistic style, public-domain elements, or conventional visual elements does not establish substantial similarity.
 
@@ -117,7 +117,7 @@ The restrictions in this Section 5 do not apply to:
 
 ## 6. Reservation of Rights and Additional Permissions
 
-6.1 Copyright and all other intellectual property rights in the Assets remain with their respective rightsholders. This License grants only the non-exclusive permissions expressly set forth herein; it does not assign or transfer any copyright or other intellectual property right, nor does it grant any trademark, patent, or other rights. Each Rights Holder reserves all rights not expressly granted, including the right to exercise its rights directly and to grant separate licenses to third parties.
+6.1 Copyright and all other intellectual property rights in the Assets remain with their respective rights holders. This License grants only the non-exclusive permissions expressly set forth herein; it does not assign or transfer any copyright or other intellectual property right, nor does it grant any trademark, patent, or other rights. Each Rights Holder reserves all rights not expressly granted, including the right to exercise its rights directly and to grant separate licenses to third parties.
 
 6.2 Any additional license separately granted by a Rights Holder for a specific party, specific Asset, or specific use is effective solely within the scope of that grantor's own rights and the express terms of that separate grant; it neither confers general authorization on other users nor affects the remaining terms of this License.
 
@@ -131,7 +131,7 @@ The restrictions in this Section 5 do not apply to:
 
 7.3 Following termination, unless the license is reinstated under Section 7.2 or restored in writing by each relevant Rights Holder, the user must immediately cease all acts requiring authorization from the Rights Holder.
 
-7.4 Each Rights Holder may pursue all remedies available under applicable law for copyright infringement or breach of contract, including injunctive relief, elimination of adverse effects, apology, and damages.
+7.4 Each Rights Holder may pursue all remedies available under applicable law for copyright infringement or breach of contract, including injunctive relief, elimination of adverse effects, public apology, and damages.
 
 7.5 Termination of a breaching user's license does not affect valid licenses already lawfully obtained by other compliant recipients. Reinstatement under Section 7.2 does not absolve the user of legal liability incurred for conduct prior to full cure.
 
@@ -139,8 +139,8 @@ The restrictions in this Section 5 do not apply to:
 
 8.1 Nothing in this License restricts or excludes fair use, fair dealing, statutory licenses, or other copyright limitations and exceptions, nor any other statutory rights or defenses that cannot be excluded by agreement under applicable law.
 
-8.2 The Assets are provided “AS IS”. Unless otherwise expressly undertaken in writing by a Rights Holder, the Rights Holder makes no express or implied warranties of any kind, including without limitation warranties of title, non-infringement, or fitness for a particular purpose. To the maximum extent permitted by applicable law, no Rights Holder shall be liable for any direct, indirect, or incidental damages arising out of the use of or inability to use the Assets.
+8.2 The Assets are provided “AS IS”. Unless otherwise expressly undertaken in writing by a Rights Holder, the Rights Holder makes no express or implied warranties of any kind, including without limitation warranties of title, non-infringement, or fitness for a particular purpose. To the maximum extent permitted by applicable law, no Rights Holder will be liable for any direct, indirect, or incidental damages arising out of the use of or inability to use the Assets.
 
-8.3 If any provision of this License is held invalid or unenforceable, it shall be reformed to the minimum extent necessary to comply with applicable law—or, if reformation is not possible, severed—without affecting the validity or enforceability of the remaining provisions.
+8.3 If any provision of this License is held invalid or unenforceable, it must be reformed to the minimum extent necessary to comply with applicable law—or, if reformation is not possible, severed—without affecting the validity or enforceability of the remaining provisions.
 
 8.4 If this License is published in multiple languages and any discrepancy in interpretation arises among language versions, the Chinese text governs.
