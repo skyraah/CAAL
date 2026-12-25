@@ -16,9 +16,9 @@ CAAL 1.0 is a community license for general artistic assets—including textures
 
 ## 适用说明 / How to Apply
 
-权利人适用本许可证时，应在分发包或项目中附上许可证完整文本，填妥首部的年份、版权方名称、发布日期与授权联系方式，并通过文件声明、资产清单或元数据明确指定受本许可证约束的资产范围；同包分发的独立源代码或第三方素材仍适用其各自许可条款。本仓库仅发布许可证标准文本，本身不对任何具体美术作品构成授权。
+权利人适用本许可证时，应在项目或分发内容中附上本许可证完整文本，在首部载明年份、版权方名称、发布日期及授权联系方式，并通过文件声明、资产清单或元数据明确指定适用本许可证的资产范围；随同分发的独立源代码或第三方素材仍适用其各自许可条款。本仓库仅发布许可证标准文本，不构成对任何具体美术作品的授权。
 
-To apply CAAL 1.0, include the complete license text with your distribution, fill in the header fields (year, rights holder, publication date, and licensing contact), and expressly designate the covered assets via file notices, an asset manifest, or metadata. Independent source code or third-party materials distributed alongside covered assets remain governed by their own licenses. This repository publishes the license template itself and does not grant rights to any particular artwork.
+To apply CAAL 1.0, a Rights Holder must include the complete text of the License with the project or distribution, set forth the year, Rights Holder's name, publication date, and licensing contact information in the header, and expressly designate the covered Assets by means of a file notice, asset manifest, or metadata. Independent source code or third-party materials distributed alongside covered Assets remain governed by their respective licensing terms. This repository publishes the standard text of the License only and does not constitute a grant of rights in any specific artistic work.
 
 CAAL 属于附限制条件的专用美术资产许可证，并非 OSI 认证的开源软件许可证。需按 SPDX 语法标注时，可使用自定义标识 `LicenseRef-CAAL-1.0`（非 SPDX 官方注册短标识符）。不同语种文本间存在解释分歧的，依第 8.4 款以中文文本为准。
 
@@ -26,9 +26,9 @@ CAAL is a custom restrictive asset license, not an OSI-approved open-source soft
 
 ## 徽章 / Badges
 
-采用 CAAL 1.0 的项目可在其 `README.md` 或发布页中嵌入下列徽章（也可将 [`badges/`](badges/) 目录下的 SVG 文件直接复制到项目仓库内引用）。徽章仅作直观标识，使用时仍须按第 3.1 款要求标明署名、来源并随分发包附上许可证完整文本。
+适用 CAAL 1.0 的项目可在其 `README.md` 或发布页面嵌入下列徽章，或将 [`badges/`](badges/) 目录下的 SVG 文件直接纳入项目仓库引用。徽章仅作直观标识，不替代第 3.1 款规定的署名、来源标注及随附许可证完整文本义务。
 
-Projects adopting CAAL 1.0 may embed the badges below in their `README.md` or release pages (or vendor the SVG files from [`badges/`](badges/) directly). A badge serves only as a visual summary and does not replace the attribution and full-text inclusion requirements of Section 3.1.
+Projects governed by CAAL 1.0 may embed the badges below in their `README.md` or release pages, or include the SVG files from [`badges/`](badges/) directly in their repositories. A badge serves solely as a visual notice and does not substitute for the attribution, source identification, and full-text inclusion obligations under Section 3.1.
 
 ```markdown
 <!-- 官方仓库托管 SVG / Repo-hosted SVG (English) -->
