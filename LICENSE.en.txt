@@ -61,27 +61,27 @@ Whether a use serves a commercial purpose is determined by the nature and object
 
 4.3 The fact that an Asset is adapted for or runs within paid third-party software or products, or appears alongside advertisements placed independently by a third-party platform without revenue sharing with the user, does not constitute commercial use by that user.
 
-4.4 Community Creator Revenue Exceptions
+4.4 Receiving standard platform ad-revenue shares or gratuitous audience support while ordinarily using a project, playing a game, recording or livestreaming gameplay, capturing or sharing gameplay screenshots, or demonstrating a project in operation does not constitute prohibited commercial use under this Section, provided that the Asset itself is neither offered as an object of sale nor used as the primary subject of commercial promotion.
 
-Subject to compliance with all other terms of this License, the following activities do not constitute prohibited commercial use under this Section:
+4.5 Community Project Creator Revenue Exceptions
 
-(a) distributing a project free of charge on a public distribution platform and receiving creator rewards, ad-revenue shares, or similar standard platform incentives through that platform's ordinary mechanisms;
+With respect to a project embodying substantial independent creative contributions, and subject to compliance with all other terms of this License, the following activities by a creator or maintainer of the project do not constitute prohibited commercial use under this Section:
 
-(b) receiving voluntary donations, sponsorships, or grants to support a creator or the development and maintenance of a project—including offering acknowledgments, community status identifiers, or similar recognition conferring no differential access to content—provided that payment is not made a condition for obtaining an Asset or project-exclusive content, custom deliverables, early access, or feature unlocks;
+(a) distributing the project free of charge on a public distribution platform and receiving creator rewards, ad-revenue shares, or similar standard incentives through that platform's ordinary mechanisms;
 
-(c) setting voluntary donation milestones unattached to bespoke or commissioned requests, and releasing the resulting work to all users free of charge and on equal terms once a milestone is met; and
+(b) receiving voluntary donations, sponsorships, or grants to support the creator or the development and maintenance of the project—including offering acknowledgments, community status identifiers, or similar recognition conferring no differential access to content—provided that payment is not made a condition for obtaining an Asset or project-exclusive content, custom deliverables, early access, or feature unlocks; and
 
-(d) receiving standard platform ad-revenue shares or gratuitous audience support in the course of ordinary gameplay, livestreaming, video recording, capturing screenshots, or demonstrating a project in operation, provided that the Asset itself is neither offered as an object of sale nor used as the primary subject of commercial promotion.
+(c) setting voluntary donation milestones unattached to bespoke or commissioned requests, and releasing the resulting work to all users free of charge and on equal terms once a milestone is met.
 
-The exceptions in this Section 4.4 apply solely to projects embodying substantial independent creative contributions. They do not apply where a person merely copies verbatim, repackages, converts formats, or makes minor color adjustments or other insubstantial modifications to Assets, relying primarily on the Assets themselves as the principal attraction to obtain platform incentives or donations.
+Merely copying Assets verbatim, repackaging them, converting formats, or making minor color adjustments or other insubstantial modifications—while relying primarily on the Assets themselves as the principal attraction to obtain such incentives or donations—does not constitute a project embodying substantial independent creative contributions.
 
 5. Artificial Intelligence Use Restrictions
 
-For purposes of this Section 5, “AI System” includes discriminative, generative, and other machine-learning models, as well as any tool or system driven or partly controlled by such models. All restrictions on Assets in this Section apply equally to Derivative Works. Whether for commercial or non-commercial purposes, this License grants no permission for any of the artificial-intelligence activities set forth below; without prior written authorization from each relevant Rights Holder, no user may perform, engage another to perform, or knowingly assist another in performing any of the following acts:
+For purposes of this Section 5, “AI Model” includes generative (including diffusion), discriminative, and other machine-learning models; and “AI System” means an AI Model itself or any tool or system integrating, driven by, or partly controlled by an AI Model. All restrictions on Assets in this Section apply equally to Derivative Works. Whether for commercial or non-commercial purposes, this License grants no permission for any of the artificial-intelligence activities set forth below; without prior written authorization from each relevant Rights Holder, no user may perform, engage another to perform, or knowingly assist another in performing any of the following acts:
 
 5.1 Training and Data Mining
 
-No Asset may be scraped, collected, reproduced, extracted, converted, stored, supplied, or otherwise used to build datasets or to train, fine-tune (including via LoRA or other model-adaptation techniques), or otherwise develop or optimize any AI or machine-learning model.
+No Asset may be used to train, fine-tune (including via LoRA or other model-adaptation techniques), evaluate, or otherwise develop or optimize any AI Model, nor may any dataset containing an Asset be scraped, collected, organized, compiled, or supplied for any such purpose.
 
 Each Rights Holder expressly reserves all rights relating to text and data mining (TDM) under applicable law and grants no such permission under this License.
 
